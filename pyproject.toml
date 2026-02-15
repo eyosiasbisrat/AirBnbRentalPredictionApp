@@ -1,0 +1,20 @@
+[project]
+name = "mls1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+   "huggingface-hub==0.29.3",
+   "ipykernel>=7.2.0",
+   "joblib==1.4.2",
+   "jupyter>=1.1.1",
+   "matplotlib>=3.10.8",
+   "matplotlib-inline>=0.2.1",
+   "numpy==2.0.2",
+   "pandas==2.2.2",
+   "scikit-learn==1.6.1",
+   "seaborn>=0.13.2",
+   "streamlit==1.43.2",
+   "xgboost==2.1.4",
+]
